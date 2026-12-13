@@ -4,253 +4,119 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Trevor Sullivan | Game Developer</title>
-  <meta name="description" content="Portfolio of Trevor Sullivan: CS student and indie game developer making Fortnite UEFN games, C++ games, and tabletop designs.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- ============ NAV ============ -->
   <header class="nav">
-    <a href="#top" class="nav-logo">TS<span>.</span></a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
-    <nav class="nav-links">
-      <a href="#featured">Featured</a>
-      <a href="#more">More Games</a>
-      <a href="#tabletop">Tabletop</a>
+    <a href="#top" class="logo">Trevor Sullivan</a>
+    <nav>
+      <a href="#games">Games</a>
       <a href="#about">About</a>
-      <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main id="top">
 
-    <!-- ============ HERO ============ -->
     <section class="hero">
-      <p class="eyebrow">// portfolio</p>
       <h1>Trevor Sullivan</h1>
-      <p class="tagline">CS student &amp; indie game developer. I build gameplay systems in <strong>Verse (Fortnite UEFN)</strong> and <strong>C++</strong>, and design tabletop games.</p>
-      <div class="hero-links">
-        <a class="btn btn-primary" href="#featured">See my work</a>
-        <!-- TODO: put your résumé PDF at assets/resume.pdf -->
-        <a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      <p>CS student and game developer. I make Fortnite islands in UEFN, small games in Unity, and board games.</p>
+      <div class="buttons">
+        <a class="btn btn-main" href="mailto:trevors1775@gmail.com">Email me</a>
         <a class="btn" href="https://github.com/TrevorSullivan85" target="_blank" rel="noopener">GitHub</a>
       </div>
     </section>
 
-    <!-- ============ FEATURED PROJECTS ============ -->
-    <section id="featured" class="section">
-      <h2 class="section-title"><span>01</span> Featured Projects</h2>
-
-      <!-- ---------- PROJECT: Train Roguelike ---------- -->
-      <article class="project">
-        <div class="project-media">
-          <!-- TO ADD MEDIA: replace the placeholder div with one of these:
-               <img src="assets/images/train-roguelike/hero.jpg" alt="Train pulling into a zombie town">
-               <video src="assets/gifs/train-roguelike.mp4" autoplay muted loop playsinline></video>
-               <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
-          <div class="placeholder">assets/images/train-roguelike/hero.jpg</div>
-        </div>
-        <div class="project-body">
-          <div class="project-head">
-            <h3>Zombie Train Roguelike <span class="tag tag-wip">In development</span></h3>
-            <p class="pitch">A Fortnite roguelike where your squad rides a train from town to town, clearing zombies, looting, and gearing up before the next stop.</p>
-          </div>
-          <ul class="facts">
-            <li><b>Role</b> Co-developer <!-- TODO: e.g. "Gameplay programmer" --></li>
-            <li><b>Team</b> 2 people</li>
-            <li><b>Tools</b> UEFN, Verse</li>
-            <li><b>Timeline</b> <!-- TODO --> 2026–present</li>
-          </ul>
-          <h4>What I did</h4>
-          <ul class="bullets">
-            <li>Designed the core loop: buy gear in a safe town, ride to an abandoned town, fight and loot, pull the lever to move on.</li>
-            <li>Built town streaming: pulling the lever loads the next town and unloads the previous one. <!-- TODO: say how you did it --></li>
-            <li><!-- TODO: zombie AI / spawning / shop / anything else you built --> [Add a contribution]</li>
-          </ul>
-          <h4>Highlight</h4>
-          <p><!-- TODO: one interesting problem you solved, e.g. keeping performance up by loading/unloading towns --> [Describe one tricky problem and how you solved it.]</p>
-          <div class="project-links">
-            <!-- TODO: island code / video -->
-            <a href="#" class="link">▶ Gameplay video</a>
-            <span class="code">Island code: XXXX-XXXX-XXXX</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- ---------- PROJECT: Siege-style ---------- -->
-      <article class="project">
-        <div class="project-media">
-          <div class="placeholder">assets/images/siege/hero.jpg</div>
-        </div>
-        <div class="project-body">
-          <div class="project-head">
-            <h3>Tactical Siege Project <span class="tag tag-wip">In development</span></h3>
-            <p class="pitch">A Rainbow Six Siege–inspired tactical shooter in Fortnite, including a drone system for scouting before the breach.</p>
-          </div>
-          <ul class="facts">
-            <li><b>Role</b> Solo developer</li>
-            <li><b>Tools</b> UEFN, Verse</li>
-            <li><b>Timeline</b> <!-- TODO --> 2026–present</li>
-          </ul>
-          <h4>What I did</h4>
-          <ul class="bullets">
-            <li>Prototyped droning using Fortnite's camera systems, so players can scout as a drone and switch back to their character. <!-- TODO: adjust to what actually works --></li>
-            <li><!-- TODO --> [Add a contribution]</li>
-          </ul>
-          <h4>Highlight</h4>
-          <p><!-- TODO --> [How you got the drone camera working within UEFN's limits.]</p>
-          <div class="project-links">
-            <a href="#" class="link">▶ Prototype video</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- ---------- PROJECT: Parkour ---------- -->
-      <article class="project">
-        <div class="project-media">
-          <div class="placeholder">assets/images/parkour/hero.jpg</div>
-        </div>
-        <div class="project-body">
-          <div class="project-head">
-            <h3>200-Level Parkour <span class="tag">UEFN</span></h3>
-            <p class="pitch">A Fortnite parkour island with 200+ bite-sized levels, a pre-game lobby, and trophies for clearing every level.</p>
-          </div>
-          <ul class="facts">
-            <li><b>Role</b> Solo developer</li>
-            <li><b>Tools</b> UEFN, Verse</li>
-            <li><b>Timeline</b> <!-- TODO --> 2026</li>
-          </ul>
-          <h4>What I did</h4>
-          <ul class="bullets">
-            <li>Designed and built 200+ parkour levels plus a lobby before the run begins.</li>
-            <li>Built a progression system in Verse: trophies and gold coins persist between sessions while level progress resets.</li>
-            <li>Designed an in-island economy: players earn or buy Gold and spend it on gameplay items in a shop.</li>
-          </ul>
-          <h4>Highlight</h4>
-          <p><!-- TODO --> [How you handled persistent data in Verse: what's saved, what resets, and why.]</p>
-          <div class="project-links">
-            <a href="#" class="link">▶ Gameplay video</a>
-            <span class="code">Island code: XXXX-XXXX-XXXX</span>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <!-- ============ MORE GAMES ============ -->
-    <section id="more" class="section">
-      <h2 class="section-title"><span>02</span> More Games</h2>
+    <!-- ===== GAMES =====
+         To add a picture, replace a <div class="placeholder"> with:
+         <img src="assets/images/parkour.jpg" alt="Parkour island">
+         To add a game, copy one <article class="card"> block. -->
+    <section id="games">
+      <h2>Games</h2>
       <div class="grid">
 
         <article class="card">
-          <div class="card-media"><div class="placeholder">assets/images/rocket/thumb.jpg</div></div>
-          <div class="card-body">
-            <h3>Rocket Dodge <!-- TODO: real name --></h3>
-            <p class="card-tags">C++ · SFML · Class project</p>
-            <p>Reworked the classic <em>Timber!!!</em> into a side-scrolling space game: a rocket dodges meteors across 3 lanes, speed ramps up the longer you survive, and surviving 10 seconds charges a temporary invincibility.</p>
-            <a href="#" class="link">Source on GitHub →</a>
+          <div class="placeholder">assets/images/battlefield.jpg</div>
+          <div class="card-text">
+            <h3>Battlefield</h3> <!-- TODO: real island name -->
+            <p class="tags">Fortnite · UEFN · Published</p>
+            <p>Class-based battlefield experiences with protected spawns, clear routes to the objective for attackers and defenders, and flank routes for players hunting eliminations.</p>
+            <!-- <p class="code">Island code: XXXX-XXXX-XXXX</p> -->
           </div>
         </article>
 
         <article class="card">
-          <div class="card-media"><div class="placeholder">assets/images/soccer/thumb.jpg</div></div>
-          <div class="card-body">
-            <h3>Arcade Soccer <!-- TODO: real name --></h3>
-            <p class="card-tags">C++ · SFML · Class project</p>
-            <p>A two-player local multiplayer arcade soccer game built from a Pong foundation, with free movement around a left-to-right field.</p>
-            <a href="#" class="link">Source on GitHub →</a>
-          </div>
-        </article>
-
-        <!-- Copy a <article class="card"> block to add more games -->
-      </div>
-    </section>
-
-    <!-- ============ TABLETOP ============ -->
-    <section id="tabletop" class="section">
-      <h2 class="section-title"><span>03</span> Tabletop Design</h2>
-      <div class="grid">
-
-        <article class="card">
-          <div class="card-media"><div class="placeholder">assets/images/root/thumb.jpg</div></div>
-          <div class="card-body">
-            <h3>GCU: Root Expansion</h3>
-            <p class="card-tags">Board game · Co-designed with friends · Playtested</p>
-            <p>A custom expansion for <em>Root</em> set in a shared original universe. Three fully playtested factions, each built around its own engine: a digestion card engine, a bone-combo system with nine Alphas, and a multiverse dual-leader faction.</p>
+          <div class="placeholder">assets/images/parkour.jpg</div>
+          <div class="card-text">
+            <h3>Parkour Deathrun</h3> <!-- TODO: real island name -->
+            <p class="tags">Fortnite · UEFN · Verse · Published</p>
+            <p>A deathrun with 150+ levels, hidden hard levels, a speedrun leaderboard, and a Gold shop, built almost entirely in Verse.</p>
+            <!-- <p class="code">Island code: XXXX-XXXX-XXXX</p> -->
           </div>
         </article>
 
         <article class="card">
-          <div class="card-media"><div class="placeholder">assets/images/stock-game/thumb.jpg</div></div>
-          <div class="card-body">
-            <h3>Stock Market Game <!-- TODO: real name --></h3>
-            <p class="card-tags">Board game · Class project</p>
-            <p>A short, skill-based investing game. Players take 3 actions a turn, playing trend cards and buying and selling across 3 volatile stocks, to outsmart the market and each other.</p>
+          <div class="placeholder">assets/images/blind-spot.jpg</div>
+          <div class="card-text">
+            <h3>Blind Spot</h3>
+            <p class="tags">Unity 6 · C# · Made in one day</p>
+            <p>A 2D stealth game where your flashlight is a trade-off: turn it on to see, but any guard caught in the light charges at you.</p>
           </div>
         </article>
 
         <article class="card">
-          <div class="card-media"><div class="placeholder">assets/images/gcu-game/thumb.jpg</div></div>
-          <div class="card-body">
-            <h3>GCU Character Game <span class="tag tag-wip">Concept</span></h3>
-            <p class="card-tags">Board game · 2–6 players</p>
-            <p>A standalone game where each player is a single GCU character with wild, character-specific abilities. I'm exploring a one-vs-everyone format fought inside a character's domain.</p>
+          <div class="placeholder">assets/images/mask.jpg</div>
+          <div class="card-text">
+            <h3>Mask Game</h3> <!-- TODO: real name -->
+            <p class="tags">TODO: engine / type</p>
+            <p>TODO: one or two sentences on what the game is and what makes it fun.</p>
           </div>
         </article>
+
+        <article class="card">
+          <div class="placeholder">assets/images/star-wars-root.jpg</div>
+          <div class="card-text">
+            <h3>Star Wars Factions for Root</h3>
+            <p class="tags">Board game · Fan expansion · Playtested</p>
+            <p>The Galactic Empire and Rebel Alliance as new Root factions. Each game you draft 2 of 6 unit cards, like Darth Vader or the X-Wings. Balanced over ten playtest versions.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="placeholder">assets/images/sushi-shuffle.jpg</div>
+          <div class="card-text">
+            <h3>Sushi Shuffle</h3>
+            <p class="tags">TODO: type</p>
+            <p>TODO: one or two sentences on what the game is and what makes it fun.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="placeholder">assets/images/stocks.jpg</div>
+          <div class="card-text">
+            <h3>Stock Market Game</h3> <!-- TODO: real name -->
+            <p class="tags">Board game · Class project</p>
+            <p>A short, skill-based investing game: play trend cards, then buy and sell 3 volatile stocks to beat the market and each other.</p>
+          </div>
+        </article>
+
       </div>
     </section>
 
-    <!-- ============ ABOUT ============ -->
-    <section id="about" class="section about">
-      <h2 class="section-title"><span>04</span> About</h2>
-      <div class="about-grid">
-        <div>
-          <!-- TODO: make this sound like you -->
-          <p>I'm a Computer Science student at Marist College who wants to make games for a living. Most of my recent work is in Fortnite's UEFN with Verse, where I like building systems: progression, economies, and mechanics the base game doesn't have, like drones.</p>
-          <p>I also design board games with friends, which has taught me a lot about balance and playtesting that carries over to digital games.</p>
-        </div>
-        <!-- TODO: edit this list to match your actual skills -->
-        <ul class="skills">
-          <li>Verse / UEFN</li>
-          <li>C++ / SFML</li>
-          <li>Python</li>
-          <li>Git</li>
-          <li>Game &amp; systems design</li>
-          <li>Playtesting</li>
-        </ul>
-      </div>
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>I'm a Computer Science student at Marist University. I've been making games in some form for over 8 years, and I've been publishing Fortnite islands with UEFN for about two years. I like building the systems that make a game fun: progression, economies, and mechanics the base game doesn't have.</p>
     </section>
 
-    <!-- ============ CONTACT ============ -->
-    <section id="contact" class="section contact">
-      <h2 class="section-title"><span>05</span> Contact</h2>
-      <p>Want to talk games, collaborate, or hire me? Reach out.</p>
-      <div class="hero-links">
-        <!-- TODO: your email + LinkedIn -->
-        <a class="btn btn-primary" href="mailto:you@example.com">Email me</a>
-        <a class="btn" href="https://www.linkedin.com/in/YOUR-PROFILE" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="https://github.com/TrevorSullivan85" target="_blank" rel="noopener">GitHub</a>
-      </div>
-    </section>
   </main>
 
-  <footer class="footer">
-    <p>© <span id="year"></span> Trevor Sullivan · trevorsullivan.com</p>
+  <footer>
+    <p>© 2026 Trevor Sullivan</p>
   </footer>
 
-  <script>
-    // Mobile menu toggle
-    const toggle = document.querySelector('.nav-toggle');
-    const links = document.querySelector('.nav-links');
-    toggle.addEventListener('click', () => {
-      const open = links.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', open);
-    });
-    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
-    // Footer year
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
 </body>
 </html>
