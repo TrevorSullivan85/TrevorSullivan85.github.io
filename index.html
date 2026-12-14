@@ -30,6 +30,12 @@
       </div>
     </section>
 
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>I'm a Computer Science student at Marist University. I've been making games in some form for over 8 years, and I've been publishing Fortnite islands with UEFN for about two years. I like delving deep into the systems that make a game fun: progression, randomization, UI, economies and overall gameplay feel.</p>
+    </section>
+
     <!-- Games -->
     <section id="games">
       <h2>Games</h2>
@@ -42,6 +48,12 @@
             <p class="tags">Fortnite · UEFN · Published</p>
             <p>Class-based battlefield experience with 3 different maps to choose from. Team of attackers capture objectives defended by oposing team</p>
             <p class="code">Island code: 7993-5323-4092</p>
+            <h4>What I learned</h4>
+            <ul class="learned">
+            <li>Protecting spawns with natural cover so players aren't spawn-camped</li>
+            <li>Creating custom UI for a class selection screen</li>
+            <li>Balance over 30 classes for fair gameplay experience</li>
+            </ul>
           </div>
         </article>
 
@@ -52,6 +64,12 @@
             <p class="tags">Fortnite · UEFN · Verse · Published</p>
             <p>A seasonal deathrun with 150+ levels, hidden hard levels, a speedrun leaderboard and in-game transactions.</p>
             <p class="code">Island code: 6247-2351-7856</p>
+            <h4>What I learned</h4>
+            <ul class="learned">
+            <li>Writing gameplay systems in Verse: checkpoints, run timers and leaderboards</li>
+            <li>Saving player data between sessions (trophies, Gold, best times)</li>
+            <li>Building an in-game shop with V-Bucks purchases</li>
+            </ul>
           </div>
         </article>
 
@@ -60,53 +78,61 @@
           <div class="card-text">
             <h3>Blind Spot</h3>
             <p class="tags">Unity 6 · C# · 2D</p>
-            <p>A 2D stealth game where your goal is to steal a jewel and return it to your spawn point. Your flashlight is a trade-off: turn it on to see, but any guard caught in the light charges at you. Guard's locations pulse to help you not stumble into them in the dark.</p>
+            <p>A 2D stealth game I spent one day building where your goal is to steal a jewel and return it to your spawn point. Your flashlight is a trade-off: turn it on to see, but any guard caught in the light charges at you. Guard's locations pulse to help you not stumble into them in the dark.</p>
+            <h4>What I learned</h4>
+            <ul class="learned">
+            <li>2D lighting and shadows in Unity 6's URP</li>
+            <li>Unity's new Input System and Cinemachine 3 camera setup</li>
+            <li>Scoping a game small enough to finish in one day</li>
+            </ul>
           </div>
         </article>
 
         <article class="card">
-          <video src="assets/videos/maskcleaning.mp4" autoplay muted loop playsinline></video>
-          <div class="card-text">
+        <video src="assets/videos/maskcleaning.mp4" autoplay muted loop playsinline></video>
+        <div class="card-text">
             <h3>Mask Cleaning Game</h3>
-            <p class="tags">Godot · GDScript · 2D</p>
+            <p class="tags">Game Jam · Godot · GDScript · 2D</p>
             <p>Masks are delivered to you on a conveyor belt with issues. Dirty, Cursed, Broken Strap, whatever the issue, you put it into the correct machine to fix it. Once all issues are fixed, place masks in the outbox. If you do not work fast enough, your boss' anger bar will fill. Don't let it become full or you're fired!</p>
-          </div>
+            <h4>What I learned</h4>
+            <ul class="learned">
+            <li>Make a game idea relevant to a Game Jam theme</li>
+            <li>Utilise bitmasks to store complex states such as mask issues</li>
+            </ul>
+        </div>
         </article>
 
         <article class="card">
-          <div class="placeholder">assets/images/star-wars-root.jpg</div>
+          <img src="assets/images/RootFanFactionDisplay.png" alt="Ropot Fan Factions">
           <div class="card-text">
             <h3>Star Wars Factions for Root</h3>
             <p class="tags">Board game · Fan expansion · Playtested</p>
-            <p>The Galactic Empire and Rebel Alliance as new Root factions. Each game you draft 2 of 6 unit cards, like Darth Vader or the X-Wings. Balanced over ten playtest versions.</p>
+            <p>Root is a war board game I am a big fan of. The Galactic Empire and Rebel Alliance are Root fan factions I made. Each game you draft 2 of 6 unit cards, like Darth Vader or the X-Wings which change how the faction plays drastically. Examples of unit cards are in the image above. Balanced over many playtest versions.</p>
+            <h4>What I learned</h4>
+            <ul class="learned">
+            <li>Balancing asymmetric factions through repeated playtesting</li>
+            <li>Using a draft system to make every game play differently</li>
+            <li>Tracking versions and changes based on player feedback</li>
+            </ul>
           </div>
         </article>
 
         <article class="card">
-          <div class="placeholder">assets/images/sushi-shuffle.jpg</div>
+          <img src="assets/images/sushishuffle.PNG" alt="Sushi Shuffle">
           <div class="card-text">
             <h3>Sushi Shuffle</h3>
-            <p class="tags">TODO: type</p>
-            <p>TODO: one or two sentences on what the game is and what makes it fun.</p>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="placeholder">assets/images/stocks.jpg</div>
-          <div class="card-text">
-            <h3>Stock Market Game</h3> <!-- TODO: real name -->
-            <p class="tags">Board game · Class project</p>
-            <p>A short, skill-based investing game: play trend cards, then buy and sell 3 volatile stocks to beat the market and each other.</p>
-          </div>
+            <p class="tags">Board game · 2 player</p>
+            <p>Draw cards to spend them in certain combinations to make sushi. The more complex the sushi, the more points. Number of player actions start at one. May sacrifice gaining points to obtain more actions per turn. Reach goal amount of points first to win!</p>
+            <h4>What I learned</h4>
+            <ul class="learned">
+            <li>Creating basic printed visuals for board game pieces</li>
+            <li>Experimentation with ramp up mechanics for players to have more impact as the game goes on</li>
+            <li>Balancing luck with skill to ensure a fun experience for players</li>
+            </ul>
+        </div>
         </article>
 
       </div>
-    </section>
-
-    <!-- ===== ABOUT ===== -->
-    <section id="about" class="about">
-      <h2>About</h2>
-      <p>I'm a Computer Science student at Marist University. I've been making games in some form for over 8 years, and I've been publishing Fortnite islands with UEFN for about two years. I like building the systems that make a game fun: progression, economies, and mechanics the base game doesn't have.</p>
     </section>
 
   </main>
